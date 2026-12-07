@@ -3,7 +3,7 @@
 
 <div align="center">
 
-# Kunal Sikdar
+# Kunal 
 
 ### `voidhat-kunal`
 
